@@ -62,7 +62,7 @@ codemeistre-frontend
 
 # (2) 1-1-3
 > - um repo com 1 módulo (usado por outros repos), um outro com 1 móudlo, um om 3 (workspaces Yarn para uso interno apenas)
-> - o `cnode` e o `codeplay` ficarãm em repos distintos
+> - o `cnode` e o `codeplay` ficarão em repos distintos
 > - manter apenas uma única API para os diversos clientes web
 > - manter os dois clientes web em um único repo
 
