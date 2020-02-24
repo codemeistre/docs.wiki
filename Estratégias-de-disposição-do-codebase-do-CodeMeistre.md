@@ -17,11 +17,11 @@ codemeistre-backend
 │   ├── database/
 │   ├── helpers/
 │   └── ...
-├── codeboard-api ~
+├── codeboard-api
 │   ├── tsconfig.json
 │   ├── package.json    => [@codemeistre-backend/codeboard-api]
 │   └── ...
-├── codebench-api ~
+├── codebench-api
 │   ├── tsconfig.json
 │   ├── package.json    => [@codemeistre-backend/codebench-api]
 │   └── ...
