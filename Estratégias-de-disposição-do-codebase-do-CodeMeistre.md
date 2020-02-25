@@ -19,11 +19,11 @@ codemeistre-backend
 │   └── ...
 ├── codeboard-api
 │   ├── tsconfig.json
-│   ├── package.json    => [@codemeistre-backend/codeboard-api]
+│   ├── package.json    => [@codemeistre/codeboard-api]
 │   └── ...
 ├── codebench-api
 │   ├── tsconfig.json
-│   ├── package.json    => [@codemeistre-backend/codebench-api]
+│   ├── package.json    => [@codemeistre/codebench-api]
 │   └── ...
 ├── node_modules/
 ├── tsconfig.template.json
@@ -38,18 +38,18 @@ codemeistre-frontend
 ├── common
 │   ├── helpers/
 │   ├── ...
-│   └── package.json    => [@codemeistre-frontend/common]
+│   └── package.json    => [@codemeistre/frontend-common]
 ├── codeboard-web
 │   ├── public/
 │   ├── src/
 │   ├── tsconfig.json
-│   ├── package.json    => [@codemeistre-frontend/codeboard-web]
+│   ├── package.json    => [@codemeistre/codeboard-web]
 │   └── ...
 ├── codebench-web
 │   ├── public/
 │   ├── src/
 │   ├── tsconfig.json
-│   ├── package.json    => [@codemeistre-frontend/codebench-web]
+│   ├── package.json    => [@codemeistre/codebench-web]
 │   └── ...
 ├── node_modules/
 ├── tsconfig.template.json
