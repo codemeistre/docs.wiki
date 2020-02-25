@@ -64,7 +64,7 @@ codemeistre-frontend
 </details>
 
 # (2) 1-1-3
-> - um repo com 1 módulo (usado por outros repos), um outro com 1 módulo, um om 3 (workspaces Yarn para uso interno apenas)
+> - um repo com 1 módulo (usado por outros repos), um outro com 1 módulo, um com 3 (workspaces Yarn para uso interno apenas)
 > - o `cnode` e o `codeplay` ficarão em repos distintos
 > - manter apenas uma única API para os diversos clientes web
 > - manter os dois clientes web em um único repo
@@ -136,7 +136,7 @@ codemeistre-frontend
 </details>
 
 # (3) 1-5-3
-> - um repo com 1 módulo (usado por outros repos), um outro com 1 módulo, um om 3 (workspaces Yarn para uso interno apenas)
+> - um repo com 1 módulo (usado por outros repos), um outro com 1 módulo, um com 3 (workspaces Yarn para uso interno apenas)
 > - unificar todos os repositórios concentrados no ecossistema "backend" (backed by nodejs)
 > - manter apenas uma única API para os diversos clientes web
 > - unificar todos os repositórios concentrados no ecossistema "frontend"
