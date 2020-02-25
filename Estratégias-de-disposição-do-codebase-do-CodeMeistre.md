@@ -199,6 +199,10 @@ codemeistre-frontend
 
 ---
 
+[![Yarn workspaces](https://classic.yarnpkg.com/assets/posts/2018-02-15-nohoist/monorepo-2.svg)](https://classic.yarnpkg.com/blog/2018/02/15/nohoist/)
+
+---
+
 #### Observações
 - Para usar o repositório `codemeistre/shared` como dependência dos demais, teremos que usar a seguinte URL: `git+https://<REPO_ACCESS_TOKEN>:x-oauth-basic@github.com/codemeistre/shared#semver:^x.y.z`
 - Caso algum workspace _(pasta com `package.json` que está em um repo que utiliza o esquema de Workspaces do Yarn)_, precise usar uma versão de um outro workspace que não esteja no repo, então será necessário criar uma tag no git para marcar o commit que tem essa versão. `git ls-tree HEAD`, `git tag {pasta}-v{semver}` e `git push origin --tags`. Isso é necessário pois a resolução do NPM/Yarn tentará procurar essa versão em algum registry público.
