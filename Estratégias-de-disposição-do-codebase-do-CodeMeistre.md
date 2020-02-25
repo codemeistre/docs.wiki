@@ -212,6 +212,7 @@ codemeistre-frontend
 
 Usar [workspaces do Yarn](https://classic.yarnpkg.com/en/docs/cli/workspace/) permitirá estruturar o repositório como na estrutura da direita na imagem abaixo:
 [![Yarn workspaces](https://classic.yarnpkg.com/assets/posts/2018-02-15-nohoist/monorepo-2.svg)](https://classic.yarnpkg.com/blog/2018/02/15/nohoist/)
+Algumas _3rd party libraries_ podem não funcionar bem essa ideia de manter ela no `node_modules` do diretório raiz. Será necessário usar a feature [nohoist](https://classic.yarnpkg.com/blog/2018/02/15/nohoist) do Yarn para contornar isso.
 
 ---
 
