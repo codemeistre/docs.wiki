@@ -4,6 +4,8 @@
 > - manter duas API's, um para cada cliente web, mas num único repo
 > - manter os dois clientes web em um único repo
 
+<details>
+
 ```
 shared
 ├── src/
@@ -59,11 +61,15 @@ codemeistre-frontend
 └── package.json
 ```
 
+</details>
+
 # (2) 1-1-3
 > - um repo com 1 módulo (usado por outros repos), um outro com 1 módulo, um om 3 (workspaces Yarn para uso interno apenas)
 > - o `cnode` e o `codeplay` ficarão em repos distintos
 > - manter apenas uma única API para os diversos clientes web
 > - manter os dois clientes web em um único repo
+
+<details>
 
 ```
 shared
@@ -127,12 +133,15 @@ codemeistre-frontend
 └── package.json
 ```
 
+</details>
 
 # (3) 1-5-3
 > - um repo com 1 módulo (usado por outros repos), um outro com 1 módulo, um om 3 (workspaces Yarn para uso interno apenas)
 > - unificar todos os repositórios concentrados no ecossistema "backend" (backed by nodejs)
 > - manter apenas uma única API para os diversos clientes web
 > - unificar todos os repositórios concentrados no ecossistema "frontend"
+
+<details>
 
 ```
 shared
@@ -197,8 +206,11 @@ codemeistre-frontend
 └── package.json
 ```
 
+</details>
+
 ---
 
+Usar [workspaces do Yarn](https://classic.yarnpkg.com/en/docs/cli/workspace/) permitirá estruturar o repositório como na estrutura da direita na imagem abaixo:
 [![Yarn workspaces](https://classic.yarnpkg.com/assets/posts/2018-02-15-nohoist/monorepo-2.svg)](https://classic.yarnpkg.com/blog/2018/02/15/nohoist/)
 
 ---
