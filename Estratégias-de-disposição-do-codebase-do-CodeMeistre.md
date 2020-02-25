@@ -200,4 +200,5 @@ codemeistre-frontend
 ---
 
 #### Observações
-- Para usar o repositório `codemeistre/shared` como dependência dos demais, teremos que usar a seguinte URL: `git+https://<REPO_ACCESS_TOKEN>:x-oauth-basic@github.com/codemeistre/shared#semver:^2.0.0`
+- Para usar o repositório `codemeistre/shared` como dependência dos demais, teremos que usar a seguinte URL: `git+https://<REPO_ACCESS_TOKEN>:x-oauth-basic@github.com/codemeistre/shared#semver:^x.y.z`
+- Caso algum workspace _(pasta com `package.json` que está em um repo que utiliza o esquema de Workspaces do Yarn)_, precise usar uma versão de um outro workspace que não esteja no repo, então será necessário criar uma tag no git para marcar o commit que tem essa versão. `git ls-tree HEAD`, `git tag {pasta}-v{semver}` e `git push origin --tags`
