@@ -1,4 +1,4 @@
-# (1) 1-2-3
+# (1) 1-2-3 ✔️
 > - um repo com 1 módulo (usado por outros repos) e dois com 3 (workspaces Yarn para uso interno apenas)
 > - o `cnode` e o `codeplay` ficarão em repos distintos
 > - manter duas API's, um para cada cliente web, mas num único repo
