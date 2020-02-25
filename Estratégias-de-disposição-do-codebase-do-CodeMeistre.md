@@ -13,7 +13,7 @@ shared
 
 ```
 codemeistre-backend
-├── common
+├── common              => virtual directory (https://www.typescriptlang.org/docs/handbook/module-resolution.html#virtual-directories-with-rootdirs)
 │   ├── database/
 │   ├── helpers/
 │   └── ...
