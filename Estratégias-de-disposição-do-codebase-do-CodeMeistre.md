@@ -210,12 +210,10 @@ codemeistre-frontend
 
 ---
 
-Usar [workspaces do Yarn](https://classic.yarnpkg.com/en/docs/cli/workspace/) permitirá estruturar o repositório como na estrutura da direita na imagem abaixo:
-[![Yarn workspaces](https://classic.yarnpkg.com/assets/posts/2018-02-15-nohoist/monorepo-2.svg)](https://classic.yarnpkg.com/blog/2018/02/15/nohoist/)
-Algumas _3rd party libraries_ (eg: react-native) podem não funcionar bem com essa ideia de manter ela no `node_modules` do diretório pai. Será necessário usar a feature [nohoist](https://classic.yarnpkg.com/blog/2018/02/15/nohoist) do Yarn para forçar que ela seja instalada no `node_modules` do módulo de depende dela.
-
----
-
 #### Observações
-- Para usar o repositório `codemeistre/shared` como dependência dos demais, teremos que usar a seguinte URL: `git+https://<REPO_ACCESS_TOKEN>:x-oauth-basic@github.com/codemeistre/shared#semver:^x.y.z`
-- Caso algum workspace _(pasta com `package.json` que está em um repo que utiliza o esquema de Workspaces do Yarn)_, precise usar uma versão de um outro workspace que não esteja no repo, então será necessário criar uma tag no git para marcar o commit que tem essa versão. `git ls-tree HEAD`, `git tag {pasta}-v{semver}` e `git push origin --tags`. Isso é necessário pois a resolução do NPM/Yarn tentará procurar essa versão em algum registry público.
+
+- Usar [workspaces do Yarn](https://classic.yarnpkg.com/en/docs/cli/workspace/) permitirá estruturar o repositório como na estrutura da direita na imagem abaixo:
+[![Yarn workspaces](https://classic.yarnpkg.com/assets/posts/2018-02-15-nohoist/monorepo-2.svg)](https://classic.yarnpkg.com/blog/2018/02/15/nohoist/)
+Algumas _3rd party libraries_ (eg: react-native) podem não funcionar bem com essa ideia de manter ela no `node_modules` do diretório pai. Será necessário usar a feature [nohoist](https://classic.yarnpkg.com/blog/2018/02/15/nohoist) do Yarn para forçar que ela seja instalada no `node_modules` do módulo de depende dela;
+- Para usar o repositório `codemeistre/shared` como dependência nos demais, teremos que usar o seguinte formato de URL: `git+https://{REPO_ACCESS_TOKEN}:x-oauth-basic@github.com/codemeistre/shared#semver:^x.y.z`. O valor de `REPO_ACCESS_TOKEN` pode ser obtido [aqui](https://github.com/settings/tokens/new?scopes=repo&description=codemeistre-shared-access);
+- Caso algum workspace _(pasta com `package.json` que está em um repo que utiliza o esquema de Workspaces do Yarn)_, precise usar uma versão de um outro workspace que não esteja no repo, então será necessário criar uma tag no Git para marcar o commit que tem essa versão, para que ela possa ser usada no lugar. `git ls-tree HEAD`, `git tag {pasta}-v{semver}` e `git push origin --tags`. Isso é necessário pois a resolução do NPM/Yarn tentará procurar essa versão em algum registry público. O link da versão seguirá o seguinte formato: `git+https://{REPO_ACCESS_TOKEN}:x-oauth-basic@github.com/codemeistre/{REPO_NAME}.git#{pasta}-v{semver}`
