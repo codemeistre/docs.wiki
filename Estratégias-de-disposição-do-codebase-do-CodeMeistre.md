@@ -1,5 +1,5 @@
-# (1) 1-2-3 ✔️
-> - um repo com 1 módulo (usado por outros repos), um com 2, e um com 3 (workspaces Yarn para uso interno apenas)
+# (1) 1-2-2 ✔️
+> - um repo com 1 módulo (usado por outros repos) e dois com 2 (workspaces Yarn para uso interno apenas)
 > - o `cnode` e o `codeplay` ficarão em repos distintos
 > - manter duas APIs, um para cada cliente web, mas num único repo
 > - manter os dois clientes web em um único repo
@@ -14,7 +14,7 @@ shared
 ```
 
 ```
-codemeistre-backend
+backend
 ├── common              => virtual directory (https://www.typescriptlang.org/docs/handbook/module-resolution.html#virtual-directories-with-rootdirs)
 │   ├── database/
 │   ├── helpers/
@@ -36,11 +36,7 @@ codemeistre-backend
 ```
 
 ```
-codemeistre-frontend
-├── common
-│   ├── helpers/
-│   ├── ...
-│   └── package.json    => [@codemeistre/frontend-common]
+frontend
 ├── codeboard-web
 │   ├── public/
 │   ├── src/
