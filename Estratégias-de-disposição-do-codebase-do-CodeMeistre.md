@@ -15,7 +15,7 @@ shared
 
 ```
 backend
-├── common              => virtual directory (https://www.typescriptlang.org/docs/handbook/module-resolution.html#virtual-directories-with-rootdirs)
+├── common              => podendo ser um 'virtual directory' caso o build seja customizado (https://www.typescriptlang.org/docs/handbook/module-resolution.html#virtual-directories-with-rootdirs)
 │   ├── database/
 │   ├── helpers/
 │   └── ...
