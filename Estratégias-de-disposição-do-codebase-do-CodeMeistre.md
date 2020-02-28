@@ -227,3 +227,5 @@ git tag -d {tag} # apagar a tag localmente
 git push origin :{tag} # apagar a tag do remoto
 ```
 Isso é necessário pois a resolução do NPM/Yarn tentará procurar essa versão em algum registry público/privado. O link da versão seguirá o seguinte formato: `git+https://{REPO_ACCESS_TOKEN}:x-oauth-basic@github.com/codemeistre/{REPO_NAME}.git#{tag}`
+
+- Existirá um único lockfile, localizado na raiz do projeto. Vide [Yarn issue #5428](https://github.com/yarnpkg/yarn/issues/5428)
