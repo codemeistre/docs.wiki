@@ -204,6 +204,11 @@ codemeistre-frontend
 
 </details>
 
+#### Alguns comandos caso queira trabalhar com os workspaces do Yarn (top-level package)
+- `yarn workspace <workspace_name> <command>`: Executar o comando `<command>` no workspace `<workspace_name>`
+- `yarn workspaces run <command>`: Executar um comando do Yarn em cada workspace
+- `yarn workspaces info`: Mostrar a árvore de dependências do workspace
+
 ---
 
 #### Observações
