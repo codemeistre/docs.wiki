@@ -1,5 +1,5 @@
-# (1) 1-2-2 ✔️
-> - um repo com 1 módulo (usado por outros repos) e dois com 2 (workspaces Yarn para uso interno apenas)
+# (1) N-2-2 ✔️
+> - um repo com N módulos (workspaces Yarn, usado por outros repos; públicos) e dois com 2 (workspaces Yarn para uso interno apenas)
 > - o `cnode` e o `codeplay` ficarão em repos distintos
 > - manter duas APIs, um para cada tipo de cliente (admin e aluno), mas num único repo
 > - manter os dois clientes web em um único repo ~ _controverso_
@@ -8,8 +8,11 @@
 
 ```
 shared
-├── src/
-├── package.json        => [@codemeistre/shared]
+├── packages/             => cada diretório é uma lib/package publicado no NPM
+├── .prettierrc
+├── .huskyrc
+├── node_modules/
+├── package.json
 └── yarn.lock
 ```
 
@@ -28,8 +31,7 @@ backend
 │   ├── package.json    => [@codemeistre/codebench-api]
 │   └── ...
 ├── node_modules/
-├── tsconfig.template.json
-├── .gitignore
+├── tsconfig.json
 ├── .prettierrc
 ├── .huskyrc
 └── package.json
@@ -51,7 +53,6 @@ frontend
 │   └── ...
 ├── node_modules/
 ├── tsconfig.template.json
-├── .gitignore
 ├── .prettierrc
 ├── .huskyrc
 └── package.json
