@@ -8,7 +8,7 @@
 
 ```
 shared
-├── packages/             => cada diretório é uma lib/package publicado no NPM
+├── packages/            => cada diretório é uma lib publicada no NPM
 ├── .prettierrc
 ├── .huskyrc
 ├── node_modules/
