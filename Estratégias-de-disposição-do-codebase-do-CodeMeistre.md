@@ -7,7 +7,7 @@
 <details>
 
 ```
-shared
+shared                   (*) público
 ├── packages/            => cada diretório é uma lib publicada no NPM
 ├── .prettierrc
 ├── .huskyrc
