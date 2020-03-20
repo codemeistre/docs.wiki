@@ -42,7 +42,7 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 - um _Object-Relational Mapping_ que pode ser executado no Nodejs usando TypeScript ou JavaScript
 - escolhido por ter maior compatibilidade com o TypeScript e ser mais robusto que o ORM [Sequelize](https://sequelize.org)
 
-### ♻️ ~[Docker](https://www.docker.com) Plataform~
+### ♻️ [Docker](https://www.docker.com) Plataform
 - v19
 - plataforma de contêineres para execuções de programas em ambientes isolados e seguros
 
