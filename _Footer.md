@@ -1,3 +1,3 @@
 <div align="center">
-  <h3>Copyright (c) 2019 - now <b>CodeMeistre</b></h3>
+  <h4>Copyright © 2019 - <i>now</i> <b>CodeMeistre</b></h4>
 </div>
