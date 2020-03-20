@@ -1,5 +1,5 @@
-Informações sobre as principais partes do conjunto de tecnologias adotado em ambiente de desenvolvimento; incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante no projeto.
-> **informar**: versão usada em ambiente de desenvolvimento, nome e a sua finalidade no contexto do projeto. Além de um indicador de que se trata de um projeto de código-aberto.
+Informações sobre as principais partes do conjunto de tecnologias adotado em ambiente de desenvolvimento; incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante nos projetos.
+> **informar**: versão usada em ambiente de desenvolvimento, nome e a sua finalidade no contexto nos projetos. Além de um indicador de que se trata de um projeto de código-aberto.
 
 ## Toolbox
 
@@ -10,7 +10,7 @@ Informações sobre as principais partes do conjunto de tecnologias adotado em a
 ### ♻️ [Git](https://git-scm.com)
 - v2.17
 - sistema de controle de versão distribuído
-- usado para gerenciar as versões dos códigos desse projeto
+- usado para gerenciar as versões dos códigos-fonte dos projetos
 
 ### ♻️ [Yarn](https://yarnpkg.com)
 - v1.21
