@@ -5,7 +5,7 @@ Informações sobre as principais partes do conjunto de tecnologias adotado em a
 
 ### ♻️ [Visual Studio Code](https://code.visualstudio.com)
 - _versão mais recente possível, de preferência_
-- editor de código ideal para o desenvolvimento desse projeto
+- editor de código ideal para o desenvolvimento dos projetos
 
 ### ♻️ [Git](https://git-scm.com)
 - v2.17
