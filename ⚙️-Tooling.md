@@ -1,0 +1,8 @@
+## Extensões para navegadores
+- Refined GitHub: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/refined-github-) | [Chrome](https://chrome.google.com/webstore/detail/refined-github/hlepfoohegkhhmjieoechaddaejaokhf)
+- [Octotree](https://www.octotree.io)
+- React Dev Tools: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/react-devtools) | [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
+- Redux Dev Tools: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/reduxdevtools) | [Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)
+- [OctoLinker](https://octolinker.now.sh)
+- um JSON viwer: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/jsonview) | [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
+- [npmhub](https://npmhub.org)
