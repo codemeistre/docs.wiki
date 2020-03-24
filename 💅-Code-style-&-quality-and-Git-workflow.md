@@ -4,5 +4,5 @@
 Esse padrão pode ser reforçado com o ESLint usando a configuração [`eslint-config-airbnb`](https://www.npmjs.com/package/eslint-config-airbnb)
 
 ## Git
-- Os repositórios Git seguem a especificação [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0) para manter um estilo de mensagens de commits legíveis e analisáveis computacionalmente.  
+- Como os projetos utilizam [Semantic Versioning](https://semver.org), os repositórios Git seguem a especificação [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0) para manter um estilo de mensagens de commits legíveis e analisáveis computacionalmente.  
 Esse padrão pode ser reforçado usando a lib [`@commitlint/config-conventional`](https://github.com/conventional-changelog/commitlint) junto com a [`commitizen`](https://github.com/commitizen/cz-cli)
