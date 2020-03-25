@@ -1,24 +1,6 @@
 Informações sobre as principais partes do conjunto de tecnologias adotado em ambiente de desenvolvimento; incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante nos projetos.
 > **informar**: versão usada em ambiente de desenvolvimento, nome e a sua finalidade no contexto nos projetos. Além de um indicador de que se trata de um projeto de código-aberto.
 
-## Toolbox
-
-### ♻️ [Visual Studio Code](https://code.visualstudio.com)
-- _versão mais recente possível, de preferência_
-- editor de código ideal para o desenvolvimento dos projetos
-
-### ♻️ [Git](https://git-scm.com)
-- v2.17
-- sistema de controle de versão distribuído
-- usado para gerenciar as versões dos códigos-fonte dos projetos
-
-### ♻️ [Yarn](https://yarnpkg.com)
-- v1.21
-- gerenciador de dependências (alternativa ao NPM) para o JavaScript rápido, confiável e seguro
-- usado para gerenciar as dependências dos pacotes do Nodejs
-
----
-
 ## Back-end
 
 ### ♻️ [TypeScript](https://www.typescriptlang.org)
