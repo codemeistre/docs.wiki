@@ -6,8 +6,6 @@
 
 ---
 
----
-
 ```
 $ npm whoami
 codemeistre
@@ -22,7 +20,7 @@ scope = "@codemeistre"
 ; userconfig
 @codemeistre:registry = "https://registry.npmjs.org/"
 access = "restricted"
-
+```
 ```
 # No repositório `shared` para publicar uma nova versão de um package
 $ npm publish --access public
