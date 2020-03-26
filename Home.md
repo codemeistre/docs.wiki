@@ -21,7 +21,7 @@ scope = "@codemeistre"
 @codemeistre:registry = "https://registry.npmjs.org/"
 access = "restricted"
 ```
-```
+```bash
 # No repositório `shared` para publicar uma nova versão de um package
-$ npm publish --access public
+npm publish --access public
 ```
