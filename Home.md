@@ -5,23 +5,3 @@
 | [CNode](https://trello.com/b/bWvpQTfS) | [`cnode`](https://github.com/codemeistre/cnode) |
 
 ---
-
-```
-$ npm whoami
-codemeistre
-```
-```
-$ npm config ls
-
-; cli configs
-metrics-registry = "https://registry.npmjs.org/"
-scope = "@codemeistre"
-
-; userconfig
-@codemeistre:registry = "https://registry.npmjs.org/"
-access = "restricted"
-```
-```bash
-# No repositório `shared` para publicar uma nova versão de um package
-npm publish --access public
-```
