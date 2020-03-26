@@ -7,7 +7,6 @@
 - um JSON viwer: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/jsonview) | [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
 - [npmhub](https://npmhub.org)
 
-## Ferramentas para desenvolver os códigos
-
+## outras ferramentas
 - Editor de código: [Visual Studio Code](https://code.visualstudio.com)
 - Gerenciador de dependências para o NodeJS: [Yarn](https://yarnpkg.com) (v1.21)
