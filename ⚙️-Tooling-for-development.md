@@ -7,6 +7,9 @@
 - um JSON viwer: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/jsonview) | [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
 - [npmhub](https://npmhub.org)
 
-## outras ferramentas
+## Utilitários para a base de código dos projetos
 - Editor de código: [Visual Studio Code](https://code.visualstudio.com)
 - Gerenciador de dependências para o NodeJS: [Yarn](https://yarnpkg.com) (v1.21)
+
+## outras ferramentas
+- cliente REST: [Insomnia](https://insomnia.rest); pode ser usado para gerar a documentação da API
