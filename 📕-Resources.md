@@ -1,4 +1,4 @@
-Lista de links para materiais que forem encontrados e considerados relevantes e de interesse geral para o desenvolvimento dos sistemas.
+Lista de links para materiais que forem encontrados e considerados relevantes e de interesse geral para o desenvolvimento dos projetos.
 
 # TypeScript
 - [TS in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
@@ -13,6 +13,7 @@ Lista de links para materiais que forem encontrados e considerados relevantes e 
 - [Mockaroo](https://mockaroo.com) ~ gerador de dados reais
 
 # misc
+- [npms](https://npms.io): um buscador melhorado para packages node
 - [Gerador de arquivos `.gitignore`](http://gitignore.io)
 - [Gerador de arquivos `.gitattributes`](https://gitattributes.io)
 - [Dockerfile boas práticas](https://docs.docker.com/develop/develop-images/dockerfile_best-practices)
