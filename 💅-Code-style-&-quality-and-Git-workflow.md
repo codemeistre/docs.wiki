@@ -1,8 +1,12 @@
+![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)
+![versioning: semantics](https://img.shields.io/badge/versioning-semantics-912e5c.svg)
+
 ## Code Style
 
 - Os códigos JavaScript e TypeScript seguem o [guia de estilo para JavaScript do Airbnb](https://github.com/airbnb/javascript), e [Airbnb React/JSX Style Guide](https://airbnb.io/javascript/react) com leves alterações para as aplicações React.  
 Esse padrão pode ser reforçado com o ESLint usando a configuração [`eslint-config-airbnb`](https://www.npmjs.com/package/eslint-config-airbnb)
 
 ## Git
+
 - Como os projetos utilizam [Semantic Versioning](https://semver.org), os repositórios Git seguem a especificação [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0) para manter um estilo de mensagens de commits legíveis e analisáveis computacionalmente.  
 Esse padrão pode ser reforçado usando a lib [`@commitlint/config-conventional`](https://github.com/conventional-changelog/commitlint) junto com a [`commitizen`](https://github.com/commitizen/cz-cli)
