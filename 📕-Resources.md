@@ -1,4 +1,4 @@
-Lista de links para materiais 'atemporais' que forem encontrados e considerados relevantes e de interesse geral para o desenvolvimento dos projetos.
+Lista de links para materiais 'atemporais' que forem encontrados e considerados relevantes e de interesse geral para o desenvolvimento dos projetos. O [Awesome Search](https://awesomelists.top) pode ser usado para buscar materiais menos específicos para os projetos do CodeMeistre.
 
 ## TypeScript
 - [TS in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
