@@ -1,4 +1,4 @@
-Lista de links para materiais que forem encontrados e considerados relevantes e de interesse geral para o desenvolvimento dos projetos.
+Lista de links para materiais 'atemporais' que forem encontrados e considerados relevantes e de interesse geral para o desenvolvimento dos projetos.
 
 ## TypeScript
 - [TS in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
@@ -17,4 +17,4 @@ Lista de links para materiais que forem encontrados e considerados relevantes e 
 - [Gerador de arquivos `.gitignore`](http://gitignore.io)
 - [Gerador de arquivos `.gitattributes`](https://gitattributes.io)
 - [Dockerfile boas práticas](https://docs.docker.com/develop/develop-images/dockerfile_best-practices)
-- [The Twelve-Factor App](https://12factor.net/pt_br)
+- [**The Twelve-Factor App**](https://12factor.net/pt_br/)
