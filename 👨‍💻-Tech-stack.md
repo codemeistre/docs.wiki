@@ -1,7 +1,22 @@
 Informações sobre as principais partes do conjunto de tecnologias adotado em ambiente de desenvolvimento; incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante nos projetos.
 > **informar**: versão usada em ambiente de desenvolvimento, nome e a sua finalidade no contexto nos projetos. Além de um indicador de que se trata de um projeto de código-aberto.
 
+## misc
+
+<details>
+
+### ♻️ [KeePassXC](https://keepassxc.org/)
+- última versão
+- alternativa open-source ao 1Password
+- poderá ser usado na parte administrativa dos projetos para gerar e gerenciar senhas.
+
+</details>
+
+---
+
 ## Back-end
+
+<details>
 
 ### ♻️ [TypeScript](https://www.typescriptlang.org)
 - v3
@@ -28,9 +43,13 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 - v19
 - plataforma de contêineres para execuções de programas em ambientes isolados e seguros
 
+</details>
+
 ---
 
 ## Front-end
+
+<details>
 
 ### ♻️ [React](https://pt-br.reactjs.org)
 - v16
@@ -76,3 +95,5 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 - v7
 - transpilador JavaScript mais popular, usado para construir o código-fonte _prodcution-ready_
 - usado pelo create-react-app
+
+</details>
