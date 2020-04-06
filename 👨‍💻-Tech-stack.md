@@ -1,14 +1,19 @@
-Informações sobre as principais partes do conjunto de tecnologias adotado em ambiente de desenvolvimento; incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante nos projetos.
+Informações sobre as principais partes do conjunto de tecnologias adotado em ambiente de desenvolvimento e administrativo; incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante nos projetos.
 > **informar**: versão usada em ambiente de desenvolvimento, nome e a sua finalidade no contexto nos projetos. Além de um indicador de que se trata de um projeto de código-aberto.
 
 ## misc
 
 <details>
 
+### [Trello](https://trello.com)
+- _versão web_
+- organizador de tarefa em estilo Kanban
+- usado para manter e controlar as tarefas de cada projeto
+
 ### ♻️ [KeePassXC](https://keepassxc.org/)
-- última versão
+- _última versão_
 - alternativa open-source ao 1Password
-- poderá ser usado na parte administrativa dos projetos para gerar e gerenciar senhas.
+- poderá ser usado na parte administrativa dos projetos para gerar e gerenciar senhas
 
 </details>
 
@@ -21,17 +26,17 @@ Informações sobre as principais partes do conjunto de tecnologias adotado em a
 ### ♻️ [TypeScript](https://www.typescriptlang.org)
 - v3
 - linguagem de programação (ou, "conjunto de funcionalidades") que extende as capacidades do JavaScript, possibilitando a criação de aplicações complexas em JS mas evitando a produção de problemas comuns que o JS deixa passar silenciosamente.
-Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativas no JS, etc.
+Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativas no JS, etc
 - será usada em toda _codebase_ (back-end e front-end)
 
 ### ♻️ [Node.JS](https://nodejs.org/en)
-- v12
+- v12 _(em produção deve ser esta versão ou superior)_
 - ambiente de execução de códigos JavaScript
 - ferramenta principal para a produção dos códigos que serão executados no navegador do usuário final
 
 ### ♻️ [MySQL](https://www.mysql.com)
 - v8
-- Sistema de Gerenciamento de Banco de Dados que usa o Structured Query Language
+- Sistema de Gerenciamento de Banco de Dados que usa o _Structured Query Language_ (SQL)
 - será usado para manter os dados/registros do sistema
 
 ### ♻️ [TypeORM](https://typeorm.io)
@@ -40,7 +45,7 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 - escolhido por ter maior compatibilidade com o TypeScript e ser mais robusto que o ORM [Sequelize](https://sequelize.org)
 
 ### ♻️ [Docker](https://www.docker.com) Plataform
-- v19
+- v1
 - plataforma de contêineres para execuções de programas em ambientes isolados e seguros
 
 </details>
