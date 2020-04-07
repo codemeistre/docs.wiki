@@ -13,3 +13,4 @@
 
 ## outras ferramentas
 - cliente REST: [Insomnia](https://insomnia.rest); pode ser usado para gerar a documentação da API
+- para administrar bancos de dados: [DBeaver](https://dbeaver.io)
