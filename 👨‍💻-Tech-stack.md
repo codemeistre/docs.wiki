@@ -13,7 +13,7 @@ Informações sobre as principais partes do conjunto de tecnologias adotado em a
 ### ♻️ [KeePassXC](https://keepassxc.org/)
 - _última versão_
 - alternativa open-source ao 1Password
-- poderá ser usado na parte administrativa dos projetos para gerar e gerenciar senhas
+- poderá ser usado na parte administrativa dos projetos para gerar e gerenciar senhas/secrets
 
 </details>
 
