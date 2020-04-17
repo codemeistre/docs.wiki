@@ -3,7 +3,7 @@
 
 ## Code Style
 
-- Os códigos JavaScript e TypeScript seguem o [guia de estilo para JavaScript do Airbnb](https://github.com/airbnb/javascript), e [Airbnb React/JSX Style Guide](https://airbnb.io/javascript/react) com leves alterações para as aplicações React.  
+- Os códigos JavaScript e TypeScript seguem o [guia de estilo para JavaScript do Airbnb](https://github.com/airbnb/javascript), e [Airbnb React/JSX Style Guide](https://airbnb.io/javascript/react) ~ com adaptações para as aplicações funcionarem com o formatador de código [Prettier](https://prettier.io).  
 Esse padrão pode ser reforçado com o ESLint usando a configuração [`eslint-config-airbnb`](https://www.npmjs.com/package/eslint-config-airbnb)
 
 ## Git
