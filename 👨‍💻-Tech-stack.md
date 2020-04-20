@@ -30,7 +30,7 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 - será usada em toda _codebase_ (back-end e front-end)
 
 ### ♻️ [Node.JS](https://nodejs.org/en)
-- v12 _(em produção deve ser esta versão ou superior)_
+- v12 _(em produção deve ser uma LTS)_
 - ambiente de execução de códigos JavaScript
 - ferramenta principal para a produção dos códigos que serão executados no navegador do usuário final
 
