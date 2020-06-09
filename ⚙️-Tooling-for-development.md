@@ -12,6 +12,6 @@
 - Gerenciador de dependências para o NodeJS: [Yarn](https://yarnpkg.com) (v1.21)
 
 ## outras ferramentas
-- cliente REST para desktop: [Insomnia](https://insomnia.rest); pode ser usado para gerar a documentação da API
+- cliente REST para desktop: [Insomnia](https://insomnia.rest) (com o plugin [insomnia-plugin-faker](https://insomnia.rest/plugins/insomnia-plugin-faker)); pode ser usado para gerar a documentação da API
 	+ uma versão web inspirada no Postman: [Postwoman](https://postwoman.io) 
 - para administrar bancos de dados: [DBeaver](https://dbeaver.io)
