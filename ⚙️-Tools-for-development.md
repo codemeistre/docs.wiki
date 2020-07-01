@@ -15,4 +15,4 @@
 - cliente REST para desktop: [Insomnia](https://insomnia.rest) (com o plugin [insomnia-plugin-faker](https://insomnia.rest/plugins/insomnia-plugin-faker)); pode ser usado para gerar a documentação da API
 	+ uma versão web inspirada no Postman: [Postwoman](https://postwoman.io) 
 - para administrar bancos de dados: [DBeaver](https://dbeaver.io)
-- para criar diagramas: https://mermaid-js.github.io
+- para modelar diagramas de Engenharia de Software: https://mermaid-js.github.io
