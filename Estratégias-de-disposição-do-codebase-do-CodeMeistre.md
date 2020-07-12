@@ -1,4 +1,4 @@
-# [[ARQUIVADO]]: o conteúdo abaixo está aqui apenas para fins de registro.
+# 🗄️ [[ARQUIVADO]]: o conteúdo abaixo está aqui apenas para fins de registro.
 
 ***
 
