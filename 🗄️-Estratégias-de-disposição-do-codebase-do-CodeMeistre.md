@@ -1,3 +1,7 @@
+# [[ARQUIVADO]]: o conteúdo abaixo está aqui apenas para fins de registro.
+
+***
+
 # (1) N-2-2 ✔️
 > - um repo com N módulos (workspaces Yarn, usado por outros repos; públicos) e dois com 2 (workspaces Yarn para uso interno apenas)
 > - o `cnode` e o `codeplay` ficarão em repos distintos
