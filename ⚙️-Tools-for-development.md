@@ -4,7 +4,7 @@
 - React Dev Tools: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/react-devtools) | [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
 - Redux Dev Tools: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/reduxdevtools) | [Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)
 - [OctoLinker](https://octolinker.now.sh)
-- um JSON viwer: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/jsonview) | [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
+- um JSON viewer: [Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/jsonview) | [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
 - [npmhub](https://npmhub.org)
 
 ## Utilitários para a base de código dos projetos
