@@ -16,3 +16,4 @@
 	+ uma versão web inspirada no Postman: [Postwoman](https://postwoman.io) 
 - para administrar bancos de dados: [DBeaver](https://dbeaver.io)
 - para modelar diagramas de Engenharia de Software: https://mermaid-js.github.io
+- para visualizar o grafo de dependências de um package do NPM: http://npm.broofa.com
