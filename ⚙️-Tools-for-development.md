@@ -20,7 +20,9 @@
 - administrar SGBDs: [DBeaver](https://dbeaver.io)
 - modelar diagramas de Engenharia de Software: https://mermaid-js.github.io
 - visualizar o grafo de dependências de um package do NPM: http://npm.broofa.com
-- [**checklist** para escolher um package NPM ideal](https://codeadrian.hashnode.dev/checklist-for-choosing-an-optimal-npm-package). Responder **não** para:
+
+### Checklist para escolher um package NPM ideal
+Responder **não** para:
    + [ ] possui alguma vulnerabilidade? (conhecida): usar o [Snyk](https://snyk.io/vuln) para verificar isto.
    + [ ] está sendo mantido?: ver o score dele no [npms.io](https://npms.io); ir no repositório consultar o histórico de commits, número de issues e pull requests abertos; além da presença de algum disclaimer do autor/comunidade nesse sentido.
    + [ ] possui bugs que afetarão os seus casos de uso? eg: conflitos com outros packages; edge-case issue; problemas específicos de desempenho.
