@@ -1,5 +1,5 @@
-![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)
-![versioning: semantics](https://img.shields.io/badge/versioning-semantics-912e5c.svg)
+![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)
+![versioning: semantics](https://img.shields.io/badge/versioning-semantics-912e5c.svg?style=flat-square)
 
 ## Code Style
 
