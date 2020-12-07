@@ -23,7 +23,7 @@
 
 ### Checklist para escolher um package NPM ideal
 Responder **não** para:
-   + [ ] possui alguma vulnerabilidade? (conhecida): usar o [Snyk](https://snyk.io/vuln) para verificar isto.
+   + [ ] possui alguma vulnerabilidade? (conhecida): usar o [Snyk](https://snyk.io/vuln) e https://snyk.io/advisor para verificar isto.
    + [ ] está sendo mantido?: ver o score dele no [npms.io](https://npms.io); ir no repositório consultar a data do último release, histórico de commits, número de issues e pull requests abertos; além da presença de algum disclaimer do autor/comunidade nesse sentido
    + [ ] possui bugs que afetarão os seus casos de uso? eg: conflitos com outros packages; edge-case issue; problemas específicos de desempenho.
    + [ ] tem um tamanho aceitável? verificar no [Bundlephobia](https://bundlephobia.com)
