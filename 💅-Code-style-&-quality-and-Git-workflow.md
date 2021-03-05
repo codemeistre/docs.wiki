@@ -1,5 +1,9 @@
-![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)
-![versioning: semantics](https://img.shields.io/badge/versioning-semantics-912e5c.svg?style=flat-square)
+<p align="center">
+
+<img alt="code style: airbnb with prettier" src="https://img.shields.io/badge/code_style-%20airbnb%20-c75254.svg?style=flat-square&logo=airbnb">
+<img alt="versioning: semantics" src="https://img.shields.io/badge/versioning-semantics-912e5c.svg?style=flat-square">
+
+</p>
 
 ## Code Style
 
