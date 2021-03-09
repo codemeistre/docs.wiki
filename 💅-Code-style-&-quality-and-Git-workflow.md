@@ -2,7 +2,7 @@
 <img alt="code style: airbnb with prettier" src="https://img.shields.io/badge/code_style-prettier-f8bc45.svg?style=flat-square&logo=airbnb">
 <img alt="versioning: semantics" src="https://img.shields.io/badge/versioning-semantics-912e5c.svg?style=flat-square">
 <img alt="conventional commits" src="https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg?style=flat-square">
-<img alt="typings with typescript" src="https://img.shields.io/badge/%3C%2F%3E-TypeScript-%230074c1.svg?style=flat-square">
+<img alt="typings with typescript" src="https://img.shields.io/badge/types-TypeScript-0074c1?style=flat-square">
 
 </p>
 
