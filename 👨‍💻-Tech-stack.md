@@ -4,6 +4,7 @@ Informações sobre as principais partes do conjunto de tecnologias adotado em a
 ## misc
 
 <details>
+<summary>Lista de ferramentas de propósito geral</summary>
 
 ### [Trello](https://trello.com)
 - _versão web_
@@ -22,6 +23,7 @@ Informações sobre as principais partes do conjunto de tecnologias adotado em a
 ## Back-end
 
 <details>
+<summary>Lista de ferramentas usadas no lado backend</summary>
 
 ### ♻️ [TypeScript](https://www.typescriptlang.org)
 - v3
@@ -55,6 +57,7 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 ## Front-end
 
 <details>
+<summary>Lista de ferramentas usadas no lado frontend</summary>
 
 ### ♻️ [React](https://pt-br.reactjs.org)
 - v16
