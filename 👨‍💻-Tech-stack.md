@@ -31,10 +31,15 @@ Informações sobre as principais partes do conjunto de tecnologias adotado em a
 Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativas no JS, etc
 - será usada em toda _codebase_ (back-end e front-end)
 
-### ♻️ [Node.JS](https://nodejs.org/en)
-- v12 _(em produção deve ser uma LTS)_
+### ♻️ [Node.JS](https://nodejs.org)
+- v14 _(em produção deve ser uma LTS)_
 - ambiente de execução de códigos JavaScript
 - ferramenta principal para a produção dos códigos que serão executados no navegador do usuário final
+
+### ♻️ [NestJS](https://nestjs.com)
+- v7
+- framework progressivo para Node.JS
+- ferramenta em que a API Rest principal está desenvolvida
 
 ### ♻️ [MySQL](https://www.mysql.com)
 - v8
@@ -62,7 +67,7 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 ### ♻️ [React](https://pt-br.reactjs.org)
 - v16
 - biblioteca JavaScript baseada em componentes para criar interfaces de usuário interativas de maneira declarativa
-- usado pelo template comprado
+- ferramenta essencial para o desenvolvimento das interfaces que serão usadas por usuários finais 
 
 ### ♻️ [Bootstrap](https://getbootstrap.com)
 - v4
