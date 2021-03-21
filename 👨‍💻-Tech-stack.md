@@ -1,4 +1,4 @@
-Informações sobre as principais partes do conjunto de tecnologias adotado em ambiente de desenvolvimento e administrativo; incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante nos projetos.
+Informações sobre as principais partes (que podem ser publicamente expostas) do conjunto de tecnologias adotado no ambiente de desenvolvimento e administrativo, incluindo as bibliotecas de terceiros _(3rd-party libraries)_ que devem ser conhecidas pelo time por poderem fazer alguma diferença relevante nos projetos.
 > **informar**: versão usada em ambiente de desenvolvimento, nome e a sua finalidade no contexto nos projetos. Além de um indicador de que se trata de um projeto de código-aberto.
 
 ## misc
