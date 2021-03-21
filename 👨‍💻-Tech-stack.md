@@ -6,6 +6,9 @@ Informações sobre as principais partes (que podem ser publicamente expostas) d
 <details>
 <summary>Lista de ferramentas de propósito geral</summary>
 
+### [Git](https://git-scm.com/)
+- sistema para controle de versão dos códigos-fonte
+
 ### [Trello](https://trello.com)
 - _versão web_
 - organizador de tarefa em estilo Kanban
