@@ -1,7 +1,7 @@
 <div align="center">
 🔐
 
-| Trello board  | codebase |
+| Trello board  | codebase / discussions |
 |:----------------:|:----------:|
 | main [backend](https://trello.com/b/pgfo0wvu) | [`@codemeistre/backend`](https://github.com/codemeistre/backend) |
 | main [frontend](https://trello.com/b/mv9KocAB) | [`@codemeistre/frontend`](https://github.com/codemeistre/new-frontend) |
