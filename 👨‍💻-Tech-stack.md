@@ -29,10 +29,9 @@ Informações sobre as principais partes (que podem ser publicamente expostas) d
 <summary>Lista de ferramentas usadas no lado backend</summary>
 
 ### ♻️ [TypeScript](https://www.typescriptlang.org)
-- v3
-- linguagem de programação (ou, "conjunto de funcionalidades") que extende as capacidades do JavaScript, possibilitando a criação de aplicações complexas em JS mas evitando a produção de problemas comuns que o JS deixa passar silenciosamente.
+- v4
+- linguagem de programação que extende as capacidades do JavaScript, possibilitando a criação de aplicações complexas em JS mas evitando a produção de problemas comuns que o JS deixa passar silenciosamente.
 Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativas no JS, etc
-- será usada em toda _codebase_ (back-end e front-end)
 
 ### ♻️ [Node.JS](https://nodejs.org)
 - v14 _(em produção deve ser uma LTS)_
@@ -66,6 +65,11 @@ Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativa
 
 <details>
 <summary>Lista de ferramentas usadas no lado frontend</summary>
+
+### ♻️ [TypeScript](https://www.typescriptlang.org)
+- v4
+- linguagem de programação que extende as capacidades do JavaScript, possibilitando a criação de aplicações complexas em JS mas evitando a produção de problemas comuns que o JS deixa passar silenciosamente.
+Introduz tipagem no JS, funcionalidades do ECMAScript que ainda não são nativas no JS, etc
 
 ### ♻️ [React](https://pt-br.reactjs.org)
 - v16
