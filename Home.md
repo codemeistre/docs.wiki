@@ -3,7 +3,7 @@
 
 | Trello board  | codebase / discussions |
 |:----------------:|:----------:|
-| main [backend](https://trello.com/b/pgfo0wvu) | [`@codemeistre/backend`](https://github.com/codemeistre/backend) |
+| main [backend](https://trello.com/b/pgfo0wvu) | [`@codemeistre/backend`](https://github.com/codemeistre/backend) e [discussion](https://github.com/codemeistre/backend/discussions) |
 | main [frontend](https://trello.com/b/mv9KocAB) | [`@codemeistre/frontend`](https://github.com/codemeistre/new-frontend) |
 | [CodePlay](https://trello.com/b/9FHPQQLw) | [`CodeplayTS`](https://github.com/codemeistre/codeplayTS) |
 | [CNode](https://trello.com/b/bWvpQTfS) | [`CNode`](https://github.com/codemeistre/cnode) |
