@@ -18,3 +18,7 @@ Lista de links para materiais 'atemporais' que forem encontrados e considerados 
 - [Para gerar arquivos `security.txt`](https://securitytxt.org)
 - [Dockerfile boas práticas](https://docs.docker.com/develop/develop-images/dockerfile_best-practices)
 - [_The Twelve-Factor App_](https://12factor.net/pt_br)
+
+## arch
+
+- [Authorization| Oso](https://www.osohq.com/academy/authorization-academy-chapter-1-introduction)
