@@ -13,6 +13,13 @@
 - Editor de código: [Visual Studio Code](https://code.visualstudio.com)
 - Gerenciador de dependências para o NodeJS: [Yarn](https://yarnpkg.com) (v1.21)
 
+## Utilitários gerais
+
+- para criar diagramas Mermaid: https://mermaid-js.github.io/mermaid
+- para criar diagramas variados: https://app.diagrams.net
+- para criar diagramas UML: http://www.plantuml.com
+- para desenhos variados: https://excalidraw.com
+
 ## outros
 
 - cliente REST para desktop: [Insomnia](https://insomnia.rest) (com o plugin [insomnia-plugin-faker](https://insomnia.rest/plugins/insomnia-plugin-faker)); pode ser usado para gerar a documentação da API
