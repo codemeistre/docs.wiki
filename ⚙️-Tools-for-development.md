@@ -19,6 +19,7 @@
 - para criar diagramas variados: https://app.diagrams.net
 - para criar diagramas UML: http://www.plantuml.com
 - para desenhos variados: https://excalidraw.com
+- para diagrams variados: https://whimsical.com
 
 ## outros
 
