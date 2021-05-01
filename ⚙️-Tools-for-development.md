@@ -13,7 +13,7 @@
 - Editor de código: [Visual Studio Code](https://code.visualstudio.com)
 - Gerenciador de dependências para o NodeJS: [Yarn](https://yarnpkg.com) (v1.21)
 
-## Utilitários gerais
+## Utilitários para modelagem
 
 - para criar diagramas Mermaid: https://mermaid-js.github.io/mermaid
 - para criar diagramas variados: https://app.diagrams.net
