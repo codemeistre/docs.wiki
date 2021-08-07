@@ -3,6 +3,7 @@ Lista de links para materiais 'atemporais' que forem encontrados e considerados 
 ## TypeScript
 
 - [`type-fest`](https://www.npmjs.com/package/type-fest) ~ coleção de types essenciais
+- [ts-toolbelt](https://millsp.github.io/ts-toolbelt) ~ coleção de utilitários para TypeScript
 - [Type Search](https://microsoft.github.io/TypeSearch) ~ um buscador de types disponíveis no `@types/`
 
 ## Utilitários para desenvolvimento & prototipagem
