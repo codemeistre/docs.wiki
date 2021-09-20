@@ -38,7 +38,7 @@ Responder **não** para:
    + [ ] tem um tamanho aceitável?
    + [ ] como se compara em relação aos demais que resolvem o mesmo problema? verificar no [NPM compare](https://npmcompare.com) ou no https://jsdiff.dev
 
-#### Checklist para completar antes de codificar
+### Checklist para completar antes de codificar
 
 > https://somehowmanage.com/2021/09/05/things-to-do-before-and-after-you-write-code
 
