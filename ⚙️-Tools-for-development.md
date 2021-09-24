@@ -12,6 +12,7 @@
 
 - Editor de código: [Visual Studio Code](https://code.visualstudio.com)
 - Gerenciador de dependências para o NodeJS: [Yarn](https://yarnpkg.com) (v1.21)
+- para detectar dependências entre módulos da base de código: [`madge`](https://github.com/pahen/madge)
 
 ## Utilitários para modelagem
 
