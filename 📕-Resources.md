@@ -5,6 +5,7 @@ Lista de links para materiais 'atemporais' que forem encontrados e considerados 
 - [`type-fest`](https://www.npmjs.com/package/type-fest) ~ coleção de types essenciais
 - [ts-toolbelt](https://millsp.github.io/ts-toolbelt) ~ coleção de utilitários para TypeScript
 - [Type Search](https://microsoft.github.io/TypeSearch) ~ um buscador de types disponíveis no `@types/`
+- usar `export TSC_WATCHFILE=UseFsEventsWithFallbackDynamicPolling` para reduzir o uso ocioso de CPU. [Fonte](https://cmdcolin.github.io/2021-09-05-typescript.html)
 
 ## Utilitários para desenvolvimento & prototipagem
 
