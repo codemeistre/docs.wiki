@@ -12,6 +12,10 @@ Lista de links para materiais 'atemporais' que forem encontrados e considerados 
 - [DBDiagram](https://dbdiagram.io) para desenhar diagramas ER usando código
 - [Mockaroo](https://mockaroo.com) ~ web app gerador de dados reais
 
+## NestJS
+
+- [A Nest JS Pipeline Cheatsheet](https://www.darraghoriordan.com/2021/11/03/nest-cheatsheet-interceptor-middleware-guard) _de Darragh ORiordan_
+
 ## misc
 
 - [npms](https://npms.io) ~ um buscador melhorado para packages node
