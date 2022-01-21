@@ -15,6 +15,7 @@ Lista de links para materiais 'atemporais' que forem encontrados e considerados 
 ## NestJS
 
 - [A Nest JS Pipeline Cheatsheet](https://www.darraghoriordan.com/2021/11/03/nest-cheatsheet-interceptor-middleware-guard) _de Darragh ORiordan_
+- Usar o [Madge](https://github.com/pahen/madge) com `madge --circular --image graph.svg --ts-config src/tsconfig.json dist/` para produzir um grafo das dependências circulares do código
 
 ## misc
 
