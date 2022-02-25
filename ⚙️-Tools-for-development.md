@@ -22,14 +22,20 @@
 - para desenhos variados: https://excalidraw.com
 - para diagrams variados: https://whimsical.com
 
+## Utilitários para banco de dados
+
+- administrar SGBDs: [DBeaver](https://dbeaver.io)
+- UI client para Redis: [RESP.app](https://resp.app/)
+
 ## Outros
 
 - cliente REST para desktop: [Insomnia](https://insomnia.rest) (com o plugin [insomnia-plugin-faker](https://insomnia.rest/plugins/insomnia-plugin-faker)); pode ser usado para gerar a documentação da API
    + versão web inspirada no Postman: [Hoppscotch](https://hoppscotch.io)
-- administrar SGBDs: [DBeaver](https://dbeaver.io)
 - modelar diagramas de Engenharia de Software: https://mermaid-js.github.io https://plantuml.com
 - visualizar o grafo de dependências de um package do NPM: http://npm.broofa.com
-- para buscar bibliotecas no NPM registry: https://npms.io https://libraries.io/
+- para buscar bibliotecas no NPM registry:
+    + https://npms.io
+    + https://libraries.io
 
 ### Checklist para escolher um package NPM ideal
 Responder **não** para:
