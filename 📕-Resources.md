@@ -29,3 +29,4 @@ Lista de links para materiais 'atemporais' que forem encontrados e considerados 
 
 - [Dockerfile boas práticas](https://docs.docker.com/develop/develop-images/dockerfile_best-practices)
 - [Authorization | Oso](https://www.osohq.com/academy/authorization-academy-chapter-1-introduction)
+- [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)
