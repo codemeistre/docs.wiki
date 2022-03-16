@@ -24,6 +24,7 @@ Lista de links para materiais 'atemporais' que forem encontrados e considerados 
 - [Gerador de arquivos `.gitattributes`](https://gitattributes.io)
 - [Para gerar arquivos `security.txt`](https://securitytxt.org)
 - [_The Twelve-Factor App_](https://12factor.net/pt_br)
+- [Tao of Node](https://alexkondov.com/tao-of-node/) ~ _Design, Architecture & Best Practices_
 
 ## arch
 
