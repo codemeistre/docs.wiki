@@ -14,7 +14,8 @@
   <tr>
     <td align="center"><a href="https://github.com/dbfernandes"><img src="https://avatars2.githubusercontent.com/u/3472503?v=3" width="100px;" alt=""/><br /><sub><b>David Fernandes de Oliveira</b></sub></a><br /></td>
     <td align="center"><a href="https://github.com/micalevisk"><img src="https://avatars3.githubusercontent.com/u/13461315?v=3" width="100px;" alt=""/><br /><sub><b>Micael Levi Lima Cavalcante</b></sub></a><br /></td>
-    <td align="center"><a href="https://github.com/RCout1nho"><img src="https://avatars2.githubusercontent.com/u/50177431?v=3" width="100px;" alt=""/><br /><sub><b>Ricardo Coutinho</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/foliveirafilho"><img src="https://avatars.githubusercontent.com/u/36215435?v=4" width="100px;" alt=""/><br /><sub><b>Francisco Oliveira</b></sub></a><br /></td>
+    <td align="center"><a href="https://github.com/ElrikSouza"><img src="https://avatars.githubusercontent.com/u/72892051?v=4" width="100px;" alt=""/><br /><sub><b>Élrik Souza </b></sub></a><br /></td>
    </tr>
 </table>
 <!-- ALL-CONTRIBUTORS-LIST:END -->
