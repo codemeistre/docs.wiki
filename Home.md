@@ -4,8 +4,8 @@
 | Trello board  | codebase / discussions |
 |:----------------:|:----------:|
 | [Norren](https://trello.com/b/pgfo0wvu) | [`@codemeistre/backend`](https://github.com/codemeistre/backend) e [discussion](https://github.com/codemeistre/backend/discussions) |
-| [CNode](https://trello.com/b/bWvpQTfS/) | [`@codemeistre/backend`](https://github.com/codemeistre/cnode-nestjs) |
-| [frontend](https://trello.com/b/mv9KocAB) | [`@codemeistre/frontend`](https://github.com/codemeistre/new-frontend) |
+| [CNode](https://trello.com/b/bWvpQTfS/) | [`@codemeistre/cnode`](https://github.com/codemeistre/cnode) |
+| [frontend](https://trello.com/b/mv9KocAB) | [`@codemeistre/frontend`](https://github.com/codemeistre/frontend) |
 
 ---
 
