@@ -1,11 +1,11 @@
 <div align="center">
 🔐
 
-| Trello board  | codebase / discussions |
+| codebase / discussions |
 |:----------------:|:----------:|
-| [Norren](https://trello.com/b/pgfo0wvu) | [`@codemeistre/backend`](https://github.com/codemeistre/backend) e [discussion](https://github.com/orgs/codemeistre/discussions) |
-| [CNode](https://trello.com/b/bWvpQTfS/) | [`@codemeistre/cnode`](https://github.com/codemeistre/cnode) |
-| [frontend](https://trello.com/b/mv9KocAB) | [`@codemeistre/frontend`](https://github.com/codemeistre/frontend) |
+| [`@codemeistre/backend`](https://github.com/codemeistre/backend) e [discussion](https://github.com/orgs/codemeistre/discussions) |
+| [`@codemeistre/cnode`](https://github.com/codemeistre/cnode) |
+| [`@codemeistre/frontend`](https://github.com/codemeistre/frontend) |
 
 ---
 
