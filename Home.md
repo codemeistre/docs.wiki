@@ -1,11 +1,10 @@
 <div align="center">
 🔐
 
-| codebase / discussions |
-|:----------:|
-| [`@codemeistre/backend`](https://github.com/codemeistre/backend) e [discussion](https://github.com/orgs/codemeistre/discussions) |
-| [`@codemeistre/cnode`](https://github.com/codemeistre/cnode) |
-| [`@codemeistre/frontend`](https://github.com/codemeistre/frontend) |
+- [discussion](https://github.com/orgs/codemeistre/discussions)
+- [`@codemeistre/backend`](https://github.com/codemeistre/backend)
+- [`@codemeistre/cnode`](https://github.com/codemeistre/cnode)
+- [`@codemeistre/frontend`](https://github.com/codemeistre/frontend)
 
 ---
 
